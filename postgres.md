@@ -52,8 +52,38 @@ template1=# update pg_database set datallowconn = FALSE where datname = 'templat
 UPDATE 1
 </pre>
 
+## Install bioseq
 
-Edit configuration, usually in /etc/postgresql/9.3/main/postgresql.conf
+apt-get install postgresql-contrib-9.3
+apt-get install postgresql-server-dev-9.3
+wget http://www.bioinformatics.org/downloads/index.php/bioseg/bioseg-0.8.tar.gz
+
+alt:
+wget http://www.flymine.org/download/modmine/misc/bioseg-0.8.tar.gz
+
+see http://intrac.flymine.org/wiki/BiosegInstallation
+
+tar xzvf bioseg-0.8.tar.gz
+cd release-0.8
+make USE_PGXS=t clean
+make USE_PGXS=t
+make USE_PGXS=t install
+
+
+sudo apt-get install make
+
+cd /usr/share/postgresql/9.3/contrib
+#as pg
+psql -d template1 < bioseg.sql
+
+then connect to template1
+psql -d template1
+CREATE EXTENSION btree_gist;
+
+
+
+## Edit configuration
+usually in /etc/postgresql/9.3/main/postgresql.conf
 
 $ sudo pico /usr/share/postgresql/9.3/postgresql.conf
 Add: PORT=5432
