@@ -73,8 +73,8 @@ cd /usr/share/postgresql/9.3/contrib
 </pre>
 
 as pg
+`psql -d template1 < bioseg.sql`
 <pre>
-psql -d template1 < bioseg.sql
 psql -d template1
 CREATE EXTENSION btree_gist;
 </pre>
