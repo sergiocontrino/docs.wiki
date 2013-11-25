@@ -53,33 +53,31 @@ UPDATE 1
 </pre>
 
 ## Install bioseq
-
-apt-get install postgresql-contrib-9.3
-apt-get install postgresql-server-dev-9.3
 wget http://www.bioinformatics.org/downloads/index.php/bioseg/bioseg-0.8.tar.gz
 
-alt:
-wget http://www.flymine.org/download/modmine/misc/bioseg-0.8.tar.gz
-
 see http://intrac.flymine.org/wiki/BiosegInstallation
-
+<pre>
 tar xzvf bioseg-0.8.tar.gz
 cd release-0.8
 make USE_PGXS=t clean
 make USE_PGXS=t
 make USE_PGXS=t install
-
+</pre>
 
 sudo apt-get install make
 
+<pre>
+apt-get install postgresql-contrib-9.3
+apt-get install postgresql-server-dev-9.3
 cd /usr/share/postgresql/9.3/contrib
-#as pg
-psql -d template1 < bioseg.sql
+</pre>
 
-then connect to template1
+as pg
+<pre>
+psql -d template1 < bioseg.sql
 psql -d template1
 CREATE EXTENSION btree_gist;
-
+</pre>
 
 
 ## Edit configuration
