@@ -57,18 +57,22 @@ make USE_PGXS=t clean
 make USE_PGXS=t
 sudo make USE_PGXS=t install
 </pre>
+if necessary install make with
+`sudo apt-get install make`
 
-sudo apt-get install make
 
 <pre>
-apt-get install postgresql-contrib-9.3
-apt-get install postgresql-server-dev-9.3
-cd /usr/share/postgresql/9.3/contrib
+sudo apt-get install postgresql-contrib-9.3
+sudo apt-get install postgresql-server-dev-9.3
 </pre>
 
-as pg
-`psql -d template1 < bioseg.sql`
+as user postgres 
+`sudo su - postgres`
+
+run the commands
 <pre>
+cd /usr/share/postgresql/9.3/contrib
+`psql -d template1 < bioseg.sql`
 psql -d template1
 CREATE EXTENSION btree_gist;
 </pre>
