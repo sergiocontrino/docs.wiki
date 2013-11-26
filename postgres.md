@@ -83,7 +83,7 @@ sudo cp pg_hba.conf.sample pg_hba.conf
 ```
 and edit the file to add
 ```
-host    all         all         0.0.0.0/0             password
+host    all         all         0.0.0.0/0             md5
 ```
 
 ## Edit configuration
