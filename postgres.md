@@ -76,7 +76,15 @@ psql -d template1 < bioseg.sql
 psql -d template1
 CREATE EXTENSION btree_gist;
 ```
-
+## Allow remote connections
+```
+cd /usr/share/postgresql/9.3
+sudo cp pg_hba.conf.sample pg_hba.conf
+```
+and edit the file to add
+```
+host    all         all         0.0.0.0/0             password
+```
 
 ## Edit configuration
 usually in /etc/postgresql/9.3/main/postgresql.conf
@@ -102,10 +110,7 @@ For optimum performance. Read http://wiki.postgresql.org/wiki/Tuning_Your_Postgr
 </table>
 
 
-$ sudo mv /usr/share/postgresql/9.1/pg_hba.conf.sample /usr/share/postgresql/9.1/pg_hba.conf
-$ sudo pico /usr/share/postgresql/9.1/pg_hba.conf
-Add: host    all         all         0.0.0.0/0             password
-Press: <Ctrl>+<X> ; <Shift>+<Y> ; <Enter>
+
 
 $ sudo adduser sql
 Follow steps adding password `sql`
