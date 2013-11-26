@@ -61,7 +61,7 @@ tar xzvf bioseg-0.8.tar.gz
 cd release-0.8
 make USE_PGXS=t clean
 make USE_PGXS=t
-make USE_PGXS=t install
+sudo make USE_PGXS=t install
 </pre>
 
 sudo apt-get install make
