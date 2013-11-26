@@ -70,12 +70,12 @@ as user postgres
 `sudo su - postgres`
 
 run the commands
-<pre>
+```
 cd /usr/share/postgresql/9.3/contrib
-`psql -d template1 < bioseg.sql`
+psql -d template1 < bioseg.sql
 psql -d template1
 CREATE EXTENSION btree_gist;
-</pre>
+```
 
 
 ## Edit configuration
