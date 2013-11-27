@@ -49,7 +49,9 @@ UPDATE 1
 ## Install bioseq
 wget http://www.bioinformatics.org/downloads/index.php/bioseg/bioseg-0.8.tar.gz
 
-see http://intrac.flymine.org/wiki/BiosegInstallation
+see http://intrac.flymine.org/wiki/BiosegInstallation<br>
+and http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/bioseg/
+
 <pre>
 tar xzvf bioseg-0.8.tar.gz
 cd release-0.8
@@ -87,6 +89,10 @@ host    all         all         0.0.0.0/0             md5
 ```
 
 ## Edit configuration
+
+see: http://intrac.flymine.org/wiki/PostgresSettings <br>
+and http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/
+
 usually in /etc/postgresql/9.3/main/postgresql.conf
 you will need to restart
 ```
