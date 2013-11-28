@@ -78,20 +78,38 @@ psql -d template1 < bioseg.sql
 psql -d template1
 CREATE EXTENSION btree_gist;
 ```
-## Allow remote connections
-```
-cd /usr/share/postgresql/9.3
-sudo cp pg_hba.conf.sample pg_hba.conf
-```
-and edit the file to add
-```
-host    all         all         0.0.0.0/0             md5
-```
-
 ## Edit configuration
-
 see: http://intrac.flymine.org/wiki/PostgresSettings  
 and http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/
+
+### Allow remote connections
+```
+cd /etc/postgresql/9.3/main/
+```
+edit the file ```postgresql.conf```
+<table>
+<tr><td>listen_addresses<td>‘*’
+<tr><td>port<td>5432
+</table>
+
+you can also adjust and fine tune the access methods in the file ```pg_hba.conf```
+
+here some example settings:
+```
+local   all             postgres                                peer
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+# "local" is for Unix domain socket connections only
+local   all             all                                     md5
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            md5
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+host    all         all         172.25.137.0/23       md5
+```
+see http://www.postgresql.org/docs/9.3/static/auth-pg-hba-conf.html
+
+### Tuning database parameters
+
 
 usually in /etc/postgresql/9.3/main/postgresql.conf
 you will need to restart
