@@ -82,10 +82,21 @@ CREATE EXTENSION btree_gist;
 see: http://intrac.flymine.org/wiki/PostgresSettings  
 and http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/
 
-### Allow remote connections
 ```
 cd /etc/postgresql/9.3/main/
 ```
+
+after your changes you will need to restart the databese
+```
+sudo su - postgres
+/etc/init.d/postgresql restart
+```
+
+Note: some settings actually don't require restart of the database and can be done 'live'
+
+
+### Allow remote connections
+
 edit the file ```postgresql.conf```
 <table>
 <tr><td>listen_addresses<td>‘*’
@@ -109,14 +120,6 @@ host    all         all         172.25.137.0/23       md5
 see http://www.postgresql.org/docs/9.3/static/auth-pg-hba-conf.html
 
 ### Tuning database parameters
-
-
-usually in /etc/postgresql/9.3/main/postgresql.conf
-you will need to restart
-```
-sudo su - postgres
-/etc/init.d/postgresql restart
-```
 
 For optimum performance. Read http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server for more information.
 <table>
