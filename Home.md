@@ -4,3 +4,6 @@ Welcome to the docs wiki!
 * [Operating System settings](https://github.com/sergiocontrino/docs/wiki/1.-Operating-System-settings)
 * [PostgreSQL installation and InterMine basic setting] (https://github.com/sergiocontrino/docs/wiki/2.-PostgreSQL-installation-and-InterMine-basic-settings)
 * [Database Tuning] (https://github.com/sergiocontrino/docs/wiki/3.-Database-server-tuning)
+
+
+[notes and useful links] (https://github.com/sergiocontrino/docs/wiki/Notes)
