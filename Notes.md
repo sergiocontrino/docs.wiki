@@ -1,4 +1,7 @@
 ### Postgres ###
+
+* [pg: kernel resources](http://www.postgresql.org/docs/current/static/kernel-resources.html)
+* [pg: resources consumption](http://www.postgresql.org/docs/9.3/static/runtime-config-resource.html)
 * [pg: wal_configuration](http://www.postgresql.org/docs/9.3/static/wal-configuration.html)
 * [pg: wal runtime](http://www.postgresql.org/docs/9.3/static/runtime-config-wal.html)
 * [pg: logging](http://www.postgresql.org/docs/9.1/static/runtime-config-logging.html)
