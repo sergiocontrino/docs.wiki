@@ -12,6 +12,8 @@
 ### InterMine ###
 * [radek's guide to intermine set up](http://intrac.flymine.org/wiki/0toHero)
 
+### Java ###
+* [Java resources] (http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
 
 ### Tools ###
 * [markdown guide](https://help.github.com/articles/github-flavored-markdown)
