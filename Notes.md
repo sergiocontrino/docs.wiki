@@ -11,3 +11,7 @@
 [markdown guide](https://help.github.com/articles/github-flavored-markdown)
 
 [more markdown (Fireball)](http://daringfireball.net/projects/markdown/syntax)
+
+[pg wiki: tuning](Read http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
+
+[public doc] (http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/)
