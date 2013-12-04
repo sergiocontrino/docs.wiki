@@ -7,8 +7,8 @@
 * [pg: logging](http://www.postgresql.org/docs/9.1/static/runtime-config-logging.html)
 * [pg wiki: tuning](http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
 
-* [public doc] (http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/)
-
+* [InterMine public doc] (http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/)
+* [performance book] (https://www.packtpub.com/article/server-configuration-tuning-postgresql)
 ### InterMine ###
 * [radek's guide to intermine set up](http://intrac.flymine.org/wiki/0toHero)
 
