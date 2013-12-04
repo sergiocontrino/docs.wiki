@@ -2,7 +2,7 @@
 * [pg: wal_configuration](http://www.postgresql.org/docs/9.3/static/wal-configuration.html)
 * [pg: wal runtime](http://www.postgresql.org/docs/9.3/static/runtime-config-wal.html)
 * [pg: logging](http://www.postgresql.org/docs/9.1/static/runtime-config-logging.html)
-* [pg wiki: tuning](Read http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
+* [pg wiki: tuning](http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
 
 * [public doc] (http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/)
 
