@@ -15,6 +15,7 @@
 
 ### Java ###
 * [Java resources] (http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
+* [ANT_OPTS] (http://javahowto.blogspot.co.uk/2006/06/6-common-errors-in-setting-java-heap.html)
 
 ### Tools ###
 * [markdown guide](https://help.github.com/articles/github-flavored-markdown)
