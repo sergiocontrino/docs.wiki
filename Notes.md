@@ -31,6 +31,7 @@ This means that the general tendency is for the Server VM to grow the heap rathe
 On the other hand, the Client VM will have a greater tendency to flush soft references rather than grow the heap.
 
 The behavior described above is true for 1.3.1 through Java SE 6 versions of the Java HotSpot VMs. This behavior is not part of the VM specification, however, and is subject to change in future releases. Likewise the -XX:SoftRefLRUPolicyMSPerMB flag is not guaranteed to be present in any given release.
+
 [ref] (http://www.oracle.com/technetwork/java/hotspotfaq-138619.html)
 </em>
 </tr>
