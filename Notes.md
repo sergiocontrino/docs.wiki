@@ -7,6 +7,9 @@
 * [pg: logging](http://www.postgresql.org/docs/9.1/static/runtime-config-logging.html)
 * [pg wiki: tuning](http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
 
+* [pg conf: parameters] (http://www.pgcon.org/2008/schedule/events/104.en.html)
+* [pg conf: performance] (http://www.pgcon.org/2011/schedule/events/336.en.html)
+
 * [InterMine public doc] (http://intermine.readthedocs.org/en/latest/system-requirements/software/postgres/postgres/)
 * [performance book] (https://www.packtpub.com/article/server-configuration-tuning-postgresql)
 
