@@ -17,8 +17,8 @@
 * [radek's guide to intermine set up](http://intrac.flymine.org/wiki/0toHero)
 
 ### Linux ###
-* [memoery usage](http://www.cyberciti.biz/faq/linux-check-memory-usage/)
-
+* [memory usage](http://www.cyberciti.biz/faq/linux-check-memory-usage/)
+* [performance testing] (http://nonfunctionaltestingtools.blogspot.co.uk/)
 ### Java ###
 * [Java resources] (http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
 * [ANT_OPTS] (http://javahowto.blogspot.co.uk/2006/06/6-common-errors-in-setting-java-heap.html)
