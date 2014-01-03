@@ -3,8 +3,12 @@ All the following log messages are generated in the class
 ```
 org.intermine.sql.writebatch.Batch
 ```
-
-
+e.g.
+```
+Enqueued 7784310 of 7784310 byte batch.
+Batch flusher has spent 25339 ms waiting for the database (duty cycle 20%) (current duty cycle 18%)
+Waited 340 ms for batch flusher
+```
 
 org.intermine.sql.writebatch.Batch     - Enqueued 10000038 of 10000038 byte batch.
 waiting for committing a batch.
