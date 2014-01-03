@@ -13,11 +13,11 @@ org.intermine.dataloader.ObjectStoreDataLoader     - Time spent: Reading: 441871
 
 
 ####duty cycle
-it is calculated as
+Calculated as
 ```java
  int totalDutyCycle = (int) (((100 * totalSpent + ((end - flusherStart) / 2)) / (end - flusherStart)));
 ```
-which translate to
+which translates to
 ```
   D = (100 * S + T/2)/T
 where
@@ -25,6 +25,8 @@ where
   S = time spent flushing (ms)
   T = total time (cumulative for one process, i.e. one source)
 ```
-not sure it is a meaningful number.
+Not sure it is a meaningful number.
+
 It seems to indicate that a low duty cycle is desirable, since it would consist in a time spent flushing which is a small portion of the processing time.
+
 The log message is triggered by any flush job since the previous message of the same type. 
