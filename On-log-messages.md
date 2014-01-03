@@ -10,11 +10,9 @@ Batch flusher has spent 25339 ms waiting for the database (duty cycle 20%) (curr
 Waited 340 ms for batch flusher
 ```
 #### Digested reading
-<em>
- * The less Waiting logs you get the better. Possibly influenced by <em>temp_buffer</em> and <em>checkpoint_segment</em> (tbc) 
- * Idem for the batch flusher; a lower duty cycle should indicate a healthier state (?).
- * Do not worry about the enqueued. 
-</em>
+  * The less Waiting logs you get the better. Possibly influenced by <em>temp_buffer</em> and <em>checkpoint_segment</em> (tbc) 
+  * Idem for the batch flusher; a lower duty cycle should indicate a healthier state (?).
+  * Do not worry about the enqueued.
 
 #### Enqueued
 e.g.
