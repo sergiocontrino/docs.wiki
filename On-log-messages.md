@@ -1,5 +1,5 @@
 ### On Batch writing
-All the following log messages are generated in the class
+All the following log messages are generated in the [class](https://github.com/intermine/intermine/blob/dev/intermine/objectstore/main/src/org/intermine/sql/writebatch/Batch.java)
 ```
 org.intermine.sql.writebatch.Batch
 ```
