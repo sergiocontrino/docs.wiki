@@ -11,10 +11,11 @@ Waited 340 ms for batch flusher
 ```
 #### Digested reading
 <em>
- * The less Waiting logs you get the better. If needed, you could try to change 
+ * The less Waiting logs you get the better. Possibly influenced by <em>temp_buffer</em> and <em>checkpoint_segment</em> (tbc) 
  * Idem for the batch flusher; a lower duty cycle should indicate a healthier state (?).
  * Do not worry about the enqueued. 
 </em>
+
 #### Enqueued
 e.g.
 ```
