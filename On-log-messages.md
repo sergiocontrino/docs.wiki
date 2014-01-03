@@ -13,7 +13,7 @@ org.intermine.dataloader.ObjectStoreDataLoader     - Time spent: Reading: 441871
 
 
 ####duty cycle
-Calculated as
+Calculated as [see Batch.java](https://github.com/intermine/intermine/blob/dev/intermine/objectstore/main/src/org/intermine/sql/writebatch/Batch.java) 
 ```java
  int totalDutyCycle = (int) (((100 * totalSpent + ((end - flusherStart) / 2)) / (end - flusherStart)));
 ```
