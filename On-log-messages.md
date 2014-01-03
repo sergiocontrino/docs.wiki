@@ -9,11 +9,12 @@ Enqueued 7784310 of 7784310 byte batch.
 Batch flusher has spent 25339 ms waiting for the database (duty cycle 20%) (current duty cycle 18%)
 Waited 340 ms for batch flusher
 ```
-##### Digested reading
+#### Digested reading
+<em>
  * The less Waiting logs you get the better. If needed, you could try to change 
  * Idem for the batch flusher; a lower duty cycle should indicate a healthier state (?).
  * Do not worry about the enqueued. 
-
+</em>
 #### Enqueued
 e.g.
 ```
