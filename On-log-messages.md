@@ -29,4 +29,6 @@ Not sure it is a meaningful number.
 
 It seems to indicate that a low duty cycle is desirable, since it would consist in a time spent flushing which is a small portion of the processing time.
 
-The log message is triggered by any flush job since the previous message of the same type. 
+The log message is triggered by any flush job since the previous message of the same type.
+
+It tends to happen only when there is intensive 'computation' (e.g. features) in the integration part (parsing of source and writing to the item database), or when data loading (from the item database to the production database).
