@@ -23,7 +23,11 @@ e.g.
 ```
 Enqueued 10000038 of 10000038 byte batch.
 ```
+Message is triggered if the current batch size is greater than a fixed (and nearly random?) number, in our case 5 millions. Note that the maximum batch size is also hard coded and is 100 millions in our case.
 
+It does not seems to be very significant, apart from signalling the presence of large batches.
+
+It could be more interesting if the 2 figures in the message actually differ (tables too big?).
 
 #### Batch flusher
 e.g.
