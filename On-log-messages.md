@@ -1,4 +1,3 @@
-
 org.intermine.sql.writebatch.Batch     - Enqueued 10000038 of 10000038 byte batch.
 waiting for committing a batch.
 
@@ -14,16 +13,18 @@ org.intermine.dataloader.ObjectStoreDataLoader     - Time spent: Reading: 441871
 
 
 ####duty cycle
-it seems to be calculated as
+it is calculated as
+```java
  int totalDutyCycle = (int) (((100 * totalSpent + ((end - flusherStart) / 2)) / (end - flusherStart)));
-
+```
 which translate to
+```
   D = (100 * S + T/2)/T
 where
   D = duty cycle [1-100]
   S = time spent flushing (ms)
   T = total time (cumulative for one process, i.e. one source)
-
+```
 not sure it is a meaningful number.
 It seems to indicate that a low duty cycle is desirable, since it would consist in a time spent flushing which is a small portion of the processing time.
 The log message is triggered by any flush job since the previous message of the same type. 
