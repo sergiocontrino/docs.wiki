@@ -11,6 +11,11 @@ org.intermine.dataloader.IntegrationWriterDataTrackingImpl     - There were no d
 org.intermine.dataloader.ObjectStoreDataLoader     - Finished dataloading 3546358 objects at 98559 objects per minute (2158911 ms total) for source modencode-lieb-metadata
 org.intermine.dataloader.ObjectStoreDataLoader     - Time spent: Reading: 441871, Writing: 1226033, Committing: 491007
 
+## Batch flusher
+e.g.
+```
+org.intermine.sql.writebatch.Batch     - Batch flusher has spent 7057 ms waiting for the database (duty cycle 27%) (current duty cycle 27%)
+```
 
 ####duty cycle
 Calculated as (see [code](https://github.com/intermine/intermine/blob/dev/intermine/objectstore/main/src/org/intermine/sql/writebatch/Batch.java)) 
@@ -32,3 +37,6 @@ It seems to indicate that a low duty cycle is desirable, since it would consist 
 The log message is triggered by any flush job since the previous message of the same type.
 
 It tends to happen only when there is intensive 'computation' (e.g. features) in the integration part (parsing of source and writing to the item database), or when data loading (from the item database to the production database).
+
+#### current duty cycle
+Same as above, but the calculation is done considering the time elapsed since the last log message
