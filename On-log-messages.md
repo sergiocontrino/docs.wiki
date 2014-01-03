@@ -18,6 +18,12 @@ had to wait for the list of flush job to empty before sending the current one
 
 org.intermine.sql.writebatch.Batch     - Batch flusher has spent 7057 ms waiting for the database (duty cycle 27%) (current duty cycle 27%)
 
+#### Enqueued
+e.g.
+```
+Enqueued 10000038 of 10000038 byte batch.
+```
+
 
 #### Batch flusher
 e.g.
@@ -48,6 +54,16 @@ It tends to happen only when there is intensive 'computation' (e.g. features) in
 
 ##### current duty cycle
 Same as above, but the calculation is done considering the time elapsed since the last log message (and the additional time spent flushing).
+
+
+
+
+#### Waited
+e.g.
+```
+Waited 244 ms for batch flusher
+```
+Message is triggered if the list of flush jobs takes more than 100 ms to be cleared.
 
 #### Summary logs
 org.intermine.dataloader.IntegrationWriterDataTrackingImpl     - Time spent: Equivalent object queries: 10788, Create object: 42535, Compute priorities: 4524, Copy fields: 326121, Store object: 978880, Data tracker write: 122592, recursing: 272048
