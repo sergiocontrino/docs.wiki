@@ -1,4 +1,4 @@
-## On Batch writing
+### On Batch writing
 All the following log messages are generated in the class
 ```
 org.intermine.sql.writebatch.Batch
@@ -21,7 +21,7 @@ e.g.
 org.intermine.sql.writebatch.Batch     - Batch flusher has spent 7057 ms waiting for the database (duty cycle 27%) (current duty cycle 27%)
 ```
 
-####duty cycle
+#####duty cycle
 Calculated as (see [code](https://github.com/intermine/intermine/blob/dev/intermine/objectstore/main/src/org/intermine/sql/writebatch/Batch.java)) 
 ```java
  int totalDutyCycle = (int) (((100 * totalSpent + ((end - flusherStart) / 2)) / (end - flusherStart)));
