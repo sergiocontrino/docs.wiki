@@ -9,14 +9,10 @@ Enqueued 7784310 of 7784310 byte batch.
 Batch flusher has spent 25339 ms waiting for the database (duty cycle 20%) (current duty cycle 18%)
 Waited 340 ms for batch flusher
 ```
-
-org.intermine.sql.writebatch.Batch     - Enqueued 10000038 of 10000038 byte batch.
-waiting for committing a batch.
-
-org.intermine.sql.writebatch.Batch     - Waited 244 ms for batch flusher
-had to wait for the list of flush job to empty before sending the current one
-
-org.intermine.sql.writebatch.Batch     - Batch flusher has spent 7057 ms waiting for the database (duty cycle 27%) (current duty cycle 27%)
+ ###### Digested reading
+ * The less Waiting logs you get the better. If needed, you could try to change 
+ * Idem for the batch flusher; a lower duty cycle should indicate a healthier state (?).
+ * Do not worry about the enqueued. 
 
 #### Enqueued
 e.g.
