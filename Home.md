@@ -6,4 +6,5 @@ Welcome to the docs wiki!
 * [Database Tuning] (https://github.com/sergiocontrino/docs/wiki/3.-Database-server-tuning)
 
 
+[On Log messages] (https://github.com/sergiocontrino/docs/wiki/On-log-messages)
 [notes and useful links] (https://github.com/sergiocontrino/docs/wiki/Notes)
