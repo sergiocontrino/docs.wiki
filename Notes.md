@@ -45,8 +45,7 @@ The behavior described above is true for 1.3.1 through Java SE 6 versions of the
 <table>
 
 <table>
-<tr><th>Option 	<th>Description
-<tr><td>server 	<td>Sets the HotSpot JVM type to server (larger default size for heap, parallel garbage collection, optimizes code more agressively at run time). If not specified, the JVM might choose this anyway based on machine type.
+<tr><td>server</td> 	<td>Sets the HotSpot JVM type to server (larger default size for heap, parallel garbage collection, optimizes code more agressively at run time). If not specified, the JVM might choose this anyway based on machine type.
 <tr><td>XX:MaxPermSize</td><td> 	Size of the Permanent Generation. Stores classes, methods, internalized strings, objects used by the VM and never deallocated. Increase if you load many classes. [Default = 96m]
 <tr><td>Xmx </td><td>	The maximum Java heap size. [Default for 64 bit Linux = 50% of available physical memory up to 2 GB]
 <tr><td>Xms </td><td>	The initial and minimum Java heap size. [Default in server mode = 25% of the amount of free physical memory in the system, up to 64 MB and at least 8 MB]
