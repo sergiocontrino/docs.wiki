@@ -1,0 +1,9 @@
+MACHINE-PGv
+modfast|8.4
+modprod0|8.4
+modprod1|8.4
+modalone|9.3
+mega0|9.3/9.1
+mega1|9.3
+mega2|9.3
+mega3|9.3
