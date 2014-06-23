@@ -1,4 +1,5 @@
-MACHINE-PGv
+|MACHINE|PGv|
+--------|------|
 modfast|8.4
 modprod0|8.4
 modprod1|8.4
