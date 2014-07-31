@@ -1,6 +1,7 @@
 ### HikariCP ###
 * [gh](https://github.com/brettwooldridge/HikariCP)
 * [about pool sizing](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing)
+* [forum](https://groups.google.com/forum/#!forum/hikari-cp)
 
 ### Postgres ###
 
