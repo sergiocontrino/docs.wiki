@@ -21,6 +21,7 @@
 * [performance testing] (http://nonfunctionaltestingtools.blogspot.co.uk/)
 
 ### Java ###
+* [Installing on Ubuntu] (https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get)
 * [Java resources] (http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
 * [ANT_OPTS] (http://javahowto.blogspot.co.uk/2006/06/6-common-errors-in-setting-java-heap.html)
 
