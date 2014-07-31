@@ -11,7 +11,6 @@
 * [pg: wal runtime](http://www.postgresql.org/docs/9.3/static/runtime-config-wal.html)
 * [pg: logging](http://www.postgresql.org/docs/9.1/static/runtime-config-logging.html)
 * [pg wiki: tuning](http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server)
-
 * [pg conf: parameters] (http://www.pgcon.org/2008/schedule/events/104.en.html)
 * [pg conf: performance] (http://www.pgcon.org/2011/schedule/events/336.en.html)
 
@@ -23,6 +22,7 @@
 * [web services docs](http://iodocs.labs.intermine.org)
 * [optimiser cache](http://extrac.sysbiol.cam.ac.uk/wiki/OptimiserCache)
 * [useful queries](http://intrac.flymine.org/wiki/UsefulQueries)
+* [doc: precomputing](http://intermine.readthedocs.org/en/latest/database/performance/precomputing/)
 
 ### Linux ###
 * [memory usage](http://www.cyberciti.biz/faq/linux-check-memory-usage/)
