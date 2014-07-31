@@ -177,14 +177,13 @@ For optimum performance. Read http://wiki.postgresql.org/wiki/Tuning_Your_Postgr
 
 
 
-$ sudo adduser sql
-Follow steps adding password `sql`
-
-$ sudo su
-$ su postgres
-$ createdb userprofile
-$ psql userprofile
-$ CREATE USER sql WITH PASSWORD 'sql';
-$ GRANT ALL PRIVILEGES ON DATABASE userprofile to sql;
-$ \q
-$ exit
+ $ sudo adduser sql
+ Follow steps adding password `sql`
+ $ sudo su
+ $ su postgres
+ $ createdb userprofile
+ $ psql userprofile
+ $ CREATE USER sql WITH PASSWORD 'sql';
+ $ GRANT ALL PRIVILEGES ON DATABASE userprofile to sql;
+ $ \q
+ $ exit
