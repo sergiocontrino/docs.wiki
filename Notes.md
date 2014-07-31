@@ -21,6 +21,7 @@
 ### InterMine ###
 * [radek's guide to intermine set up](http://intrac.flymine.org/wiki/0toHero)
 * [web services docs](http://iodocs.labs.intermine.org)
+* [optimiser cache](http://extrac.sysbiol.cam.ac.uk/wiki/OptimiserCache)
 
 ### Linux ###
 * [memory usage](http://www.cyberciti.biz/faq/linux-check-memory-usage/)
