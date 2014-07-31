@@ -1,3 +1,7 @@
+### HikariCP ###
+* [gh](https://github.com/brettwooldridge/HikariCP)
+* [about pool sizing](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing)
+
 ### Postgres ###
 
 * [pg: kernel resources](http://www.postgresql.org/docs/current/static/kernel-resources.html)
