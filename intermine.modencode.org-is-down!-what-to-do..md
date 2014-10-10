@@ -4,14 +4,14 @@
 
 -- check if tomcat is running (ps awx | grep tomcat)
  
- ?t
+ ```?t```
 
 -- go to the webapp directory
  
- cd /webapp
+ ```cd /webapp```
 
 -- start tomcat
 
- ./start.sh
+ ```./start.sh```
 
 
