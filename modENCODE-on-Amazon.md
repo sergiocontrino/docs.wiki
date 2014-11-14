@@ -1,3 +1,6 @@
+## Login 
+ ```ssh -i ENCODE_modENCODE_Oregon_modmine.pem ubuntu@54.187.218.124```
+
 ## Topology
 what|where|url
 |--------|----------|-------|
@@ -23,4 +26,18 @@ to start the server
 
 ``./start_server.sh``
 
-##[modMine is down!](./intermine.modencode.org-is-down!-what-to-do.)
+## modMine is down!
+
+-- check if tomcat is running (ps awx | grep tomcat)
+ 
+ ``` ?t ```
+
+-- go to the webapp directory
+ 
+ ```cd /webapp```
+
+-- start tomcat
+
+ ``` ./start.sh ```
+
+
