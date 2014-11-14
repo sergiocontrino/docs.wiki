@@ -10,13 +10,17 @@ tomcat logs|/webapp/tomcat/logs
 
 ## modENCODE site is down!
 check if python is running
+
 ``ps awx | grep cherryd``
 
 ``cd /website``
+
 to stop the server
+
 ``./stop_server.sh``
 
 to start the server
+
 ``./start_server.sh``
 
 ##[modMine is down!](./intermine.modencode.org-is-down!-what-to-do.)
