@@ -40,4 +40,5 @@ to start the server
 
  ``` ./start.sh ```
 
-
+## restart PostgreSQL
+```/etc/init.d/postgresql restart```
