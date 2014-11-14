@@ -4,12 +4,12 @@
 ## Topology
 what|where|url
 |--------|----------|-------|
-|modencode website | /website|  modencode.org 
-|modMine  | /webapp|  intermine.modencode.org 
-git repos | /home/ubuntu/git|
-postgres configuration| /etc/postgresql/9.1/main/postgresql.conf|
-modMine log|/webapp/modmine.log
-tomcat logs|/webapp/tomcat/logs
+|modencode website | /website|  modencode.org |
+|modMine  | /webapp|  intermine.modencode.org |
+git repos | /home/ubuntu/git||
+postgres configuration| /etc/postgresql/9.1/main/postgresql.conf||
+modMine log|/webapp/modmine.log||
+tomcat logs|/webapp/tomcat/logs||
 
 ## modENCODE site is down!
 check if python is running
