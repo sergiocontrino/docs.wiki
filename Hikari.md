@@ -16,7 +16,7 @@ For more information about the properties files in InterMine, please refer to ou
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#creating-a-new-mine
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#properties-file
 
-##Which properties?
+###Which properties?
 
  
 ###Other HikariCP configurations.
