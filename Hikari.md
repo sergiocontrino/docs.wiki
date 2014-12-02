@@ -16,10 +16,10 @@ For more information about the properties files in InterMine, please refer to ou
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#creating-a-new-mine
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#properties-file
 
-#Which properties?
+##Which properties?
 
  
-#Other HikariCP configurations.
+###Other HikariCP configurations.
 While HikariCP default settings are generally fine, there could be situations where some changes could be interesting, and HikariCP provides a good number of parameters that canbe changed (see the configuration section at https://github.com/brettwooldridge/HikariCP).
 
 For example, sometime it can be useful, to avoid exceeding the number of connections set in the database, to set the minimumIdle number of connections.
