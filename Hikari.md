@@ -5,6 +5,8 @@ HikariCP is a fast, reliable and lightweight connection pool. For details about 
 
 From the InterMine user point of view, the main change is that the maximum number of connections allocated to a database, set in properties files, is now reserved at the start and it is not any longer a ceiling to the number of connections a database can reach.
 
+Please note that this corresponds to the maximumPoolSize of the HikariCP (see below).
+
 As a consequence, setting for the previously used connection pool could exhaust the postgresql allocation at start up (either of building an InterMine database or a web application).
 
 InterMine properties has been updated to deal with the change, but you could still need to edit the `datasource.maxConnections` property for your mine in your _yourmine_ directory in the InterMine code checkout in case you set it there. This apply also to your properties file in your `.intermine` directory.
@@ -13,9 +15,19 @@ For more information about the properties files in InterMine, please refer to ou
 
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#creating-a-new-mine
 http://intermine.readthedocs.org/en/latest/get-started/tutorial/#properties-file
+
+#Which properties?
+
  
+#Other HikariCP configurations.
+While HikariCP default settings are generally fine, there could be situations where some changes could be interesting, and HikariCP provides a good number of parameters that canbe changed (see the configuration section at https://github.com/brettwooldridge/HikariCP).
 
-
+For example, sometime it can be useful, to avoid exceeding the number of connections set in the database, to set the minimumIdle number of connections.
+This could be the case in development and when deploying multiple webapps.
+For performance purposes is nevertheless suggested by Hikari people to have 
+`minimumIdle = maximumPoolSize` (our maxConnections).
+To set a minimumIdle parameter just add a line like the following to the appropriate properties file
+`db.production.datasource.minimumIdle=10`
 
 
 
