@@ -1,7 +1,14 @@
 InterMine, starting with release 1.4, is using HikariCP as its default JDBC connection pool.
 If this is not available, InterMine will use the default postgresql distribution.
+
 HikariCP is a fast, reliable and lightweight connection pool. For details about the improvements it brings please refers to https://github.com/brettwooldridge/HikariCP .
+
 From the InterMine user point of view, the main change is that the maximum number of connections allocated to a database, set in properties files, is now reserved at the start and it is not any longer a ceiling to the number of connections a database can reach.
+
+As a consequence, setting for the previously used connection pool could exhaust the postgresql allocation at start up (either of building an InterMine database or a web application).
+
+
+ 
 
 
 
