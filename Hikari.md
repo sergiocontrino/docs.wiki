@@ -1,5 +1,5 @@
 InterMine, starting with release 1.4, is using HikariCP as its default JDBC connection pool.
-If this is not available, InterMine will use the default postgresql distribution.
+If this is not available, InterMine will use the default postgresql distribution (PGPoolingDataSource).
 
 HikariCP is a fast, reliable and lightweight connection pool. For details about the improvements it brings please refers to https://github.com/brettwooldridge/HikariCP.
 
