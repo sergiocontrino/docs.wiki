@@ -24,14 +24,17 @@ While HikariCP default settings are generally fine, there could be situations wh
 
 For example, sometime it can be useful, to avoid exceeding the number of connections set in the database, to set the minimumIdle number of connections.
 This could be the case in development and when deploying multiple webapps.
+
 For performance purposes is nevertheless suggested by Hikari people to have 
 `minimumIdle = maximumPoolSize` (our maxConnections).
+
 To set a minimumIdle parameter just add a line like the following to the appropriate properties file
+
 `db.production.datasource.minimumIdle=10`
 
 
 
-
+###Further readings and references
 https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing
 
 https://groups.google.com/forum/#!forum/hikari-cp
