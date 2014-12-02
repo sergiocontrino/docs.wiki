@@ -8,7 +8,11 @@ From the InterMine user point of view, the main change is that the maximum numbe
 As a consequence, setting for the previously used connection pool could exhaust the postgresql allocation at start up (either of building an InterMine database or a web application).
 
 InterMine properties has been updated to deal with the change, but you could still need to edit the `datasource.maxConnections` property for your mine in your _yourmine_ directory in the InterMine code checkout in case you set it there. This apply also to your properties file in your `.intermine` directory.
-  
+ 
+For more information about the properties files in InterMine, please refer to our tutorial documentation (getting started), and in particular to  
+
+http://intermine.readthedocs.org/en/latest/get-started/tutorial/#creating-a-new-mine
+http://intermine.readthedocs.org/en/latest/get-started/tutorial/#properties-file
  
 
 
